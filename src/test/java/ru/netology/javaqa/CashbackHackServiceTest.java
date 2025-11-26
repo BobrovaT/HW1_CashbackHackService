@@ -1,19 +1,20 @@
 package ru.netology.javaqa;
 
-import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.*;
+import org.testng.annotations.Test;
 
-class CashbackHackServiceTest {
+import static org.testng.AssertJUnit.assertEquals;
+
+public class CashbackHackServiceTest {
 
     @Test
-    void remain() {
+    public void remain() {
         CashbackHackService service = new CashbackHackService();
         int amount = 900;
 
-        int action = service.remain(amount);
+        int actual = service.remain(amount);
         int expected = 100;
 
-        assertEquals(expected, action);
+        assertEquals(actual, expected);
     }
 }
