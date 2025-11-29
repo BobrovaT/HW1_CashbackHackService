@@ -8,7 +8,7 @@ import static org.testng.AssertJUnit.assertEquals;
 public class CashbackHackServiceTest {
 
     @Test
-    void testBelowBoundary () {
+    public void testBelowBoundary () {
         CashbackHackService service = new CashbackHackService();
         int amount = 900;
 
@@ -19,7 +19,7 @@ public class CashbackHackServiceTest {
     }
 
     @Test
-    void testToBoundary() {
+    public void testToBoundary() {
         CashbackHackService service = new CashbackHackService();
         int amount = 1000;
 
@@ -30,7 +30,7 @@ public class CashbackHackServiceTest {
     }
 
     @Test
-    void testHigherBoundary() {
+    public void testHigherBoundary() {
         CashbackHackService service = new CashbackHackService();
         int amount = 1100;
 
@@ -41,7 +41,7 @@ public class CashbackHackServiceTest {
     }
 
     @Test
-    void testNoAmount() {
+    public void testNoAmount() {
         CashbackHackService service = new CashbackHackService();
         int amount = 0;
 
@@ -52,7 +52,7 @@ public class CashbackHackServiceTest {
     }
 
     @Test
-    void testMinAmount() {
+    public void testMinAmount() {
         CashbackHackService service = new CashbackHackService();
         int amount = 100;
 
@@ -63,7 +63,7 @@ public class CashbackHackServiceTest {
     }
 
     @Test
-    void testHalfAmount () {
+    public void testHalfAmount () {
         CashbackHackService service = new CashbackHackService();
         int amount = 500;
 
